@@ -1157,7 +1157,7 @@ Section:Slider({
 
 
 local Section = Tab:Section({
-    Title = "Desync",
+    Title = "Desync (Patched in 22 Jan)",
     Opened = false
 })
 
